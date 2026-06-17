@@ -27,3 +27,4 @@ vite.config.ts.timestamp-*
 
 # Firebase CLI cache
 .firebase/
+.firebaserc
