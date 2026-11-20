@@ -25,7 +25,7 @@
 <section class="legal-card" aria-labelledby="kontakt-title">
 	<h3 id="kontakt-title">Kontakt</h3>
 	<p>
-		E-Mail: <a href="mailto:foedervereinkitaamhochheiderbu@gmail.com">foedervereinkitaamhochheiderbu@gmail.com</a>
+		E-Mail: <a href="mailto:info@fv-hochheider-busch.de">info@fv-hochheider-busch.de</a>
 	</p>
 </section>
 

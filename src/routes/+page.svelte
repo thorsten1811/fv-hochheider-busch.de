@@ -14,7 +14,7 @@
 	</p>
 	<p>
 		Vielen Dank für Ihr Verständnis. Bei Fragen erreichen Sie uns unter
-		<a href="mailto:foedervereinkitaamhochheiderbu@gmail.com">foedervereinkitaamhochheiderbu@gmail.com</a>.
+		<a href="mailto:info@fv-hochheider-busch.de">info@fv-hochheider-busch.de</a>.
 	</p>
 </section>
 

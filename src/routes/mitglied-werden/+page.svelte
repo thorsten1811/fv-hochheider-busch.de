@@ -9,7 +9,7 @@
 </p>
 
 <p class="mail">
-	<a href="mailto:foedervereinkitaamhochheiderbu@gmail.com">foedervereinkitaamhochheiderbu@gmail.com</a>
+	<a href="mailto:info@fv-hochheider-busch.de">info@fv-hochheider-busch.de</a>
 </p>
 
 <p>

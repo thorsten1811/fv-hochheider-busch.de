@@ -97,7 +97,7 @@
 
 	<div class="mobile-actions" aria-label="Schnellaktionen">
 		<a href="/mitglied-werden">Mitglied werden</a>
-		<a href="mailto:foedervereinkitaamhochheiderbu@gmail.com">E-Mail</a>
+		<a href="mailto:info@fv-hochheider-busch.de">E-Mail</a>
 	</div>
 </div>
 
