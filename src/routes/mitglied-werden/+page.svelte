@@ -1,3 +1,7 @@
+<script lang="ts">
+	import DonationSection from '$lib/DonationSection.svelte';
+</script>
+
 <h2>Mitglied werden</h2>
 
 <p>
@@ -15,6 +19,8 @@
 <p>
 	Wir melden uns zeitnah mit den weiteren Informationen zum Ablauf und den nächsten Schritten bei Ihnen.
 </p>
+
+<DonationSection />
 
 <style>
 	.mail {
